@@ -1,4 +1,4 @@
-package mypackage;
+package arraypackage;
 
 public class secondsmallestelement {
 

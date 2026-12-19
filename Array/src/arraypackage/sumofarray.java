@@ -1,4 +1,4 @@
-package mypackage;
+package arraypackage;
 import java.util.*;
 
 public class sumofarray {
