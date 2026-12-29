@@ -12,10 +12,10 @@ public class box {
     	
     }
     
-    box(int l, int b){
-    	length = l;
-        breadth = 0;
-        height = 0;
+    box(int side){
+    	length = side;
+        breadth = side;
+        height = side;
     	
     }
     box(int l, int b, int h){
