@@ -1,0 +1,24 @@
+package inheritance.java;
+
+class Animal{
+	void eat() {
+		System.out.println("Animal is eating");
+	}
+}
+class Dog extends Animal{
+	void bark() {
+		System.out.println("Dod is Barking");
+	}
+}
+
+
+public class sample_single {
+
+	public static void main(String[] args) {
+		Dog d=new Dog();
+		d.eat();
+		d.bark();
+
+	}
+
+}
